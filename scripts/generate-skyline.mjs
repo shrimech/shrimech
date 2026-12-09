@@ -1,4 +1,4 @@
-import { readFile } from "node:fs/promises";
+import { readFile, rm } from "node:fs/promises";
 import { chromium } from "playwright";
 
 function countGifFrames(gif) {
@@ -56,6 +56,8 @@ function countGifFrames(gif) {
 
 const username = "shrimech";
 const outputPath = `${username}-contribution-skyline.gif`;
+await rm(outputPath, { force: true });
+
 const browser = await chromium.launch({
   args: ["--enable-webgl", "--use-gl=angle", "--use-angle=swiftshader"],
 });
