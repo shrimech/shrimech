@@ -1,23 +1,7 @@
 # ⚡ Salah Eddine Hrimeche — The Code Dynamo
 
+[![Shrimech's GitHub contribution skyline](./shrimech-contribution-skyline.gif)](https://portfolio-ten-pearl-21.vercel.app/)
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Coding GIF" width="600"/>
-</p>
-
-## 🧑‍💻 Who Am I?
-
-<!-- <p align="center">
-  <img src="https://camo.githubusercontent.com/dc2e023e4598920399edfa35b94f7a828516c129e6b1582ef08f4f04a816b05d/68747470733a2f2f726561646d652d747970696e672d7376672e6865726f6b756170702e636f6d3f666f6e743d466972612b436f64652673697a653d33302670617573653d3130303026636f6c6f723d3242463732332663656e7465723d74727565267643656e7465723d747275652677696474683d363030266c696e65733d536f6674776172652b456e67696e656572696e672b53747564656e743b313333372b436f64696e672b5363686f6f6c3b416c776179732b6c6561726e696e672b6e65772b7468696e6773" alt="Typing SVG" />
-</p> -->
-
-| 🌟 **About Me** | 🚀 **42 Campus Mission** |
-| :--- | :--- |
-| **Name:** Salah Eddine Hrimeche | **Campus:** 1337 Rabat (42 Network) |
-| **Born:** 2001 (Level 25 ⬆️) | **Intra Profile:** [@shrimech](https://profile.intra.42.fr/users/shrimech) |
-| **Portfolio:** [shrimech.com](https://portfolio-ten-pearl-21.vercel.app/) | **Status:** Transcendance Loading... |
-
----
 
 ## 🛠️ Tech Stack & Arsenal
 
@@ -39,7 +23,6 @@
 </p>
 -->
 ---
-[![Shrimech's GitHub contribution skyline](./shrimech-contribution-skyline.gif)](https://contribution-xeeo.vercel.app/)
 
 ## ⚡ Code Block Energy
 
