@@ -39,7 +39,7 @@
 </p>
 -->
 ---
-[![Shrimech's GitHub contribution skyline](./shrimech-contribution-skyline.svg)](https://contribution-xeeo.vercel.app/)
+[![Shrimech's GitHub contribution skyline](./shrimech-contribution-skyline.gif)](https://contribution-xeeo.vercel.app/)
 
 ## ⚡ Code Block Energy
 

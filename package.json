@@ -1,0 +1,11 @@
+{
+  "name": "shrimech-contribution-skyline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate-skyline": "node scripts/generate-skyline.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}
